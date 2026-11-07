@@ -1,7 +1,7 @@
 ---
 title: Italy Ms. Q Work Trip in Abruzzo
 layout: post
-date: 2026-07-24 00:00:00 +0000
+date: 2026-08-24 00:00:00 +0000
 description: Trip to Italy
 img: italy/hadrian_1.jpeg
 fig-caption:
