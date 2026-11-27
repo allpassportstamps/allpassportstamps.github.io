@@ -13,7 +13,8 @@ Sri Lanka is my first country in South Asia. Ms. Q was here almost 10 years ago,
 
 * Lanka means land, and Sri means esteemed; it was previously Ceylon and is now Sri Lanka
 * There are Buddha statues everywhere, at road intersections, around bus stations, in cars as tiny Buddhas, and in the big temples
-* Restaurants are called "hotels"
+* Restaurants are called "hotels"; coconuts here are golden, not green
+* There are stray dogs everywhere and it's hard to avoid them sleeping on the road
 
 Placeholder
 
@@ -28,6 +29,12 @@ Suddenly a gentleman stopped me and told me that last night was a full moon and 
 
 The gentleman called himself Michael, the driver with a small limp in his foot... As soon as I got on the tuk tuk, he started overzealously selling a tour... Our first stop was the Gangaramaya Temple, where I did get to see the Buddha statues.
 
+I told my tuktuk scammer that I had to leave in 30 mins and got forced to go to a sapphire place. When I resisted, Michael threw the sink at me: "this is the last day for the 50% off promotion", "get one for your wife and pass it down to your children"...  When I tried to leave, he told me that this was not a safe part of town... 
+
+When I finally got dropped off, he got very aggressive and demanded 20x what a usual tuk tuk driver would charge... I gave him half of that and escaped. This really put a sour taste in my mouth... 
+
+Looking back on the morning, I did get to see the temple.
+
 {% include image.html src="sri_lanka/buddha.jpeg" alt="buddha" width="50%" %}{% include image.html src="sri_lanka/buddha_hair.jpeg" alt="buddha_hair" width="28%" %}
 
 There is a giant stupa, a half dome that's usually white, to celebrate Buddha's life. There was a giant Buddha statue with many Buddhas in different poses. There was also Buddha's cloth, which this temple was known for and which gave legitimacy to the rulers of Sri Lanka, as blessed by the dominant religion in this part of the world. 
@@ -35,9 +42,7 @@ There is a giant stupa, a half dome that's usually white, to celebrate Buddha's 
 
 {% include image.html src="sri_lanka/temple.jpeg" alt="temple" width="50%" %}
 
-I told my tuktuk scammer that I had to leave in 30 mins and got forced to go to a sapphire place. When I resisted, Michael threw the sink at me: "this is the last day for the 50% off promotion", "get one for your wife and pass it down to your children"...  When I tried to leave, he told me that this was not a safe part of town... 
-
-When I finally got dropped off, he got very aggressive and demanded 20x what a usual tuk tuk driver would charge... I gave him half of that and escaped. This really put a sour taste in my mouth... 
+After that rough start, I continued exploring Colombo on foot.
 
 {% include image.html src="sri_lanka/galle_face_green.jpeg" alt="galle_face_green" width="50%" %}{% include image.html src="sri_lanka/vadai.jpeg" alt="vadai" width="28%" %}
 
@@ -78,7 +83,9 @@ I had dinner at the Ministry of Crab 🦀, a popular chain known for gigantic se
 
 {% include image.html src="sri_lanka/breakfast.jpeg" alt="breakfast" width="50%" %}{% include image.html src="sri_lanka/gotu_kola.jpeg" alt="gotu_kola" width="50%" %}
 
-Jet-lagged, I woke up and explored Colombo at 6am. Visiting Pettah Market again, I stopped at a breakfast "hotel". The Muslims here have a business practice. They brought a bunch of plates of breakfast snacks to my table. Here, the practice at the Muslim restaurant is that they bring you extra food and you pay for what you eat. Obviously this makes it easier to try a bit more. This kind of affirmed this Sri Lankan stereotype that the Muslims are good businessmen, since they arrived in Sri Lanka through trade ships. 
+*Kola Kandy juice with rice porride*
+
+Jet-lagged, I woke up and explored Colombo at 6am. Visiting Pettah Market again, I stopped at a breakfast "hotel", where they brought a bunch of plates of breakfast snacks to my table. At this Muslim restaurant, they bring you extra food and you pay for what you eat. Obviously this makes it easier to try a bit more. This kind of affirmed this Sri Lankan stereotype that the Muslims are good businessmen, since they arrived in Sri Lanka through trade ships.
 
 {% include image.html src="sri_lanka/burn.jpeg" alt="burn" width="50%" %}
 
@@ -101,7 +108,9 @@ There is also the Bodhi tree where Buddha had become enlightened.
 
 > Sigiriya means "Lion Rock", an amazing piece of history by a Sri Lankan king 1600 years ago.
 
-Our second stop of the day was Sigiriya. We walked from the outer moat and canals to the king's bathing place. Then we walked further up, and saw our lion fortress. 
+Our second stop of the day was Sigiriya. The king ruled here for 18 years before the palace was abandoned and taken over as a monastery. Supposedly, he had many paintings of beautiful women, which were unfortunately taken away by the monks.
+
+We walked from the outer moat and canals to the king's bathing place. Then we walked further up, and saw our lion fortress. 
 
 {% include image.html src="sri_lanka/sigiriya_1.jpeg" alt="sigiriya_1" width="50%" %}{% include image.html src="sri_lanka/sigiriya_2.jpeg" alt="sigiriya_2" width="50%" %}
 *Our guide gushed about the ancient hydraulic system, where the water reservoir at the top of the rock powered the fountains below.*
@@ -110,19 +119,21 @@ We climbed to the lion's paws, then all the way up to the palace, where the old 
 
 {% include image.html src="sri_lanka/sigiriya_3.jpeg" alt="sigiriya_3" width="50%" %}{% include image.html src="sri_lanka/sigiriya_4.jpeg" alt="sigiriya_4" width="50%" %}
 
-Supposedly, our Sri Lankan king had many paintings of beautiful women. These paintings were unfortunately taken away by the monks. This came to be because the king ruled in Sigiriya for 18 years, and the palace was abandoned and taken over as a monastery.
-
 The views are breathtaking. They are still actively excavating it like with Copan in Honduras.
 
 {% include image.html src="sri_lanka/paintings.png" alt="paintings" width="28%" %}
 
 On the way down, we saw the mirror wall, and cave paintings of naked women that still stand to this day. 
 
+After checking into the hotel, I asked the receptionist which way to go for a walk.
+
+> She told me to be careful of roaming elephants in this area.
+
+I headed into the village and got myself a haircut.
+
 {% include image.html src="sri_lanka/haircut.jpeg" alt="haircut" width="28%" %}
 
-After checking into the hotel, I went and got myself a haircut, and watched a street vendor make Sri Lanka's famous street food, Chicken Kottu.
-
-> When I asked the receptionist which way to go for walking around, she told me to be careful of roaming elephants in this area.
+Then I watched a street vendor make Sri Lanka's famous street food, Chicken Kottu.
 
 {% include image.html src="sri_lanka/kottu_1.jpeg" alt="kottu_1" width="50%" %}{% include image.html src="sri_lanka/kottu_2.jpeg" alt="kottu_2" width="50%" %}
 
@@ -131,8 +142,74 @@ Kottu is sliced-up roti that melts in your mouth. It's a very popular street foo
 I ate it up with my hand because I didn't receive any cutlery, but it was really, really delicious. I munched it down despite the heat burning my fingers. 
 
 
-### Day 3 — Fri Nov 27, village tour and Minneriya
+### Day 3 — Elephants, Village tour and my first drive in a tuktuk?!
 
+{% include image.html src="sri_lanka/breakfast_2.jpeg" alt="breakfast_2" width="50%" %}
+
+I started off Day 3 with the famous string hoppers before our safari to see the Sri Lankan elephants. These are actually made from rice flour, the same as the hopper (crepe-like), but resemble vermicelli. I also had kola kanda and it tastes amazing!
+
+{% include image.html src="sri_lanka/elephant_2.jpeg" alt="elephant_2" width="50%" %}{% include image.html src="sri_lanka/elephant_1.jpeg" alt="elephant_1" width="50%" %}
+
+> We went to Hurulu Eco Park Safari. Elephants gather here as the water level is low in the summer and elephants love the fresh grass. Every year, hundreds of elephants meet here, called the "Gathering". 
+
+I was alone on our jeep today, but the jeep allowed me to stand up and look outside of the vehicle. 
+
+It did not take long for us to spot peacocks, mongoose (eats insects and even snakes), an eagle, and many types of birds. 
+
+However, the elephants stole the show. Sri Lankan elephants are Asian elephants. They are much smaller than African ones. 
+
+{% include image.html src="sri_lanka/elephant_3.jpeg" alt="elephant_3" width="50%" %}{% include image.html src="sri_lanka/elephant_4.jpeg" alt="elephant_4" width="50%" %}
+
+The female and young elephants roam in herds, eating lots and lots of fresh grass. The females have tiny tushes. I was so surprised to learn that elephants can live up to 80 years old!
+
+The male elephants rarely have tusks. We saw one on his own, as adult males are not part of the herd.
+
+> Fun fact, Its penis was huge! My guide joked that it brings fertility to the family.
+
+{% include image.html src="sri_lanka/elephant_5.jpeg" alt="elephant_5" width="50%" %}
+
+The safari ended after a beautiful picnic in the resting area, where I climbed up the lookout for a panoramic view. The pineapple (the smaller Sri Lankan one) the guide prepared was delicious! 
+
+In the afternoon, Prabhash, my guide took us to the village experience. 
+
+{% include image.html src="sri_lanka/cart.jpeg" alt="cart" width="28%" %}
+
+Our first stop was the ox cart ride, where I had the reins for a minute and guided the cart forward. 
+
+{% include image.html src="sri_lanka/boat_1.jpeg" alt="boat_1" width="50%" %}{% include image.html src="sri_lanka/boat_2.jpeg" alt="boat_2" width="50%" %}
+
+We then chartered a small catamaran, and went around the lake by oar. The water had tons of floating plants, similar to what I saw in Ganvie Benin just a few months ago.
+
+The boat driver stopped in the middle of the lake, and made a beautiful hat from the lily pad, as well as a necklace from the flower.
+
+There are actually 2 crocodiles in the lake, but the guide said not to worry because the water level is high now.
+
+{% include image.html src="sri_lanka/village_1.jpeg" alt="village_1" width="28%" %}{% include image.html src="sri_lanka/village_2.jpeg" alt="village_2" width="28%" %}
+
+Our next activity was cooking in a big hut. I loved making roti and coconut sambal by hand. We started with the roti, mixing flour and water, then the host grabbed two big leaves and cooked it on a hot plate.
+
+{% include image.html src="sri_lanka/village_3.jpeg" alt="village_3" width="28%" %}{% include image.html src="sri_lanka/village_4.jpeg" alt="village_4" width="28%" %}
+
+Next came the sambal. We opened a coconut and grated the meat, then combined it with garlic, lime and spices and ground everything into a paste with a big stone. 
+
+The lunch was delicious! The roti was crispy, the sambal was fresh and spicy, and 2 kittens maybe around 2-3 months old accompanied us for the lunch.
+
+{% include image.html src="sri_lanka/village_5.jpeg" alt="village_5" width="28%" %}
+
+After eating, I learned about the roof of the hut, made from coconut tree leaves woven into a durable sheet to shelter us from the sun and rain. I also saw a live demonstration of making rice flour by pounding it, sieving it, then finally grinding it.
+
+On the way back from the village, our tuk tuk driver asked if I wanted to try driving. The next thing I knew, I was behind the controls of the green tuk tuk! The clutch and brake work the same way as on a motorcycle. Quite a fun driving experience!!
+
+{% include image.html src="sri_lanka/statue.jpeg" alt="statue" width="28%" %}{% include image.html src="sri_lanka/xing.jpeg" alt="xing" width="50%" %}
+*Left: there are so many gigantic buddhas; right: Warning that wild elephants do cross the road!*
+
+After my turn at driving, I got dropped off at the town of Habarana and walked about 90 mins back to the hotel. Along the walk, I bought 2 King coconuts (not green) here, as well as the BIGGEST mango of my life!
+
+{% include image.html src="sri_lanka/fruits.jpeg" alt="fruits" width="50%" %}{% include image.html src="sri_lanka/king_coconut.jpeg" alt="king_coconut" width="28%" %}
+
+> There are many varieties of fruits here -- bananas tend to be red bananas, and pineapples are much smaller. These crops are not optimized for being in a freezer for 2 weeks like in the US, and tend to pack a lot more flavor.
+
+{% include image.html src="sri_lanka/road.jpeg" alt="road" width="50%" %}
 
 ### Day 4 — Sat Nov 28
 
