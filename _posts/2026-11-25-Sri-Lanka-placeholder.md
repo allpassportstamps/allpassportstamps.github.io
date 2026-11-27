@@ -26,7 +26,7 @@ Suddenly a gentleman stopped me and told me that last night was a full moon and 
 {% include image.html src="sri_lanka/scammed.jpeg" alt="scammed" width="28%" %}{% include image.html src="sri_lanka/lotus.jpeg" alt="lotus" width="50%" %}
 *Right: Lotus Tower in the background*
 
-The gentleman called himself Michael... And as soon as we got on, he started overzealously selling a tour... Our first stop was the Gangaramaya Temple, where I did get to see the Buddha statues.
+The gentleman called himself Michael, the driver with a small limp in his foot... As soon as I got on the tuk tuk, he started overzealously selling a tour... Our first stop was the Gangaramaya Temple, where I did get to see the Buddha statues.
 
 {% include image.html src="sri_lanka/buddha.jpeg" alt="buddha" width="50%" %}{% include image.html src="sri_lanka/buddha_hair.jpeg" alt="buddha_hair" width="28%" %}
 
@@ -91,13 +91,11 @@ I saw tons of flooded rice fields on the drive, with the rolling green mountains
 {% include image.html src="sri_lanka/dambulla_cave_1.jpeg" alt="dambulla_cave_1" width="50%" %}{% include image.html src="sri_lanka/dambulla_cave_2.jpeg" alt="dambulla_cave_2" width="50%" %}
 *Located on top of a mountain cave, the Buddhist temple once housed an ousted king of Sri Lanka, who, when he regained power, dedicated an expansion of the temple*
 
-Our first stop was Dambulla cave. I wrapped a skirt around my knees and climbed the steps to the five cave temples. Inside I saw wooden Buddhas, Hindu gods and paintings across the cave ceilings.
+Our first stop was Dambulla cave. I wrapped a skirt around my knees and climbed the steps to the five cave temples. Inside I saw wooden Buddhas and paintings across the cave ceilings, with Hindu gods worshipped alongside Buddha.
 
-We started in the first temple, built during early Buddhism, where the king hid in the temple. Then we later saw the Kandy king; then we hopped to the 5th cave, which was built around 100 years ago by the governor.
+We started in the first temple, built during early Buddhism, where the king hid. As we moved through the caves, we heard about the later period under a Kandy king, then hopped to the 5th cave, which was built around 100 years ago by the governor.
 
 {% include image.html src="sri_lanka/me.jpeg" alt="me" width="28%" %}{% include image.html src="sri_lanka/bodhi_tree.jpeg" alt="bodhi_tree" width="50%" %}
-
-Inside the temples, the Hindu gods were also worshipped alongside Buddha. There were so many wooden Buddhas and cave ceiling paintings.
 
 There is also the Bodhi tree where Buddha had become enlightened.
 
@@ -108,7 +106,7 @@ Our second stop of the day was Sigiriya. We walked from the outer moat and canal
 {% include image.html src="sri_lanka/sigiriya_1.jpeg" alt="sigiriya_1" width="50%" %}{% include image.html src="sri_lanka/sigiriya_2.jpeg" alt="sigiriya_2" width="50%" %}
 *Our guide gushed about the ancient hydraulic system, where the water reservoir at the top of the rock powered the fountains below.*
 
-We climbed to the lion's paws, then all the way up to the palace, where the old king had lived. I could see the gardens, the surrounding mountains, and even a hint of Colombo. There were multiple water reservoirs, and one of them was the king's pool. 
+We climbed to the lion's paws, then all the way up to the palace, where the old king had lived. I could see the gardens, the surrounding mountains. There were multiple water reservoirs, and one of them was the king's pool. 
 
 {% include image.html src="sri_lanka/sigiriya_3.jpeg" alt="sigiriya_3" width="50%" %}{% include image.html src="sri_lanka/sigiriya_4.jpeg" alt="sigiriya_4" width="50%" %}
 
@@ -116,11 +114,11 @@ Supposedly, our Sri Lankan king had many paintings of beautiful women. These pai
 
 The views are breathtaking. They are still actively excavating it like with Copan in Honduras.
 
-{% include image.html src="sri_lanka/paintings.png" alt="paintings" width="50%" %}
+{% include image.html src="sri_lanka/paintings.png" alt="paintings" width="28%" %}
 
 On the way down, we saw the mirror wall, and cave paintings of naked women that still stand to this day. 
 
-{% include image.html src="sri_lanka/haircut.jpeg" alt="sigiriya_3" width="50%" %}
+{% include image.html src="sri_lanka/haircut.jpeg" alt="haircut" width="28%" %}
 
 After checking into the hotel, I went and got myself a haircut, and watched a street vendor make Sri Lanka's famous street food, Chicken Kottu.
 
