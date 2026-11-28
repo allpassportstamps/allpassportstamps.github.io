@@ -209,9 +209,78 @@ After my turn at driving, I got dropped off at the town of Habarana and walked a
 
 > There are many varieties of fruits here -- bananas tend to be red bananas, and pineapples are much smaller. These crops are not optimized for being in a freezer for 2 weeks like in the US, and tend to pack a lot more flavor.
 
-{% include image.html src="sri_lanka/road.jpeg" alt="road" width="50%" %}
+{% include image.html src="sri_lanka/road.jpeg" alt="road" width="65%" %}
 
-### Day 4 — Sat Nov 28
+### Day 4 — Kandy, the last Kingdom
+
+{% include image.html src="sri_lanka/market_1.jpeg" alt="market_1" width="50%" %}{% include image.html src="sri_lanka/market_2.jpeg" alt="market_2" width="50%" %}
+
+On our way to Kandy, Prabhash and I started the day at the farmers' wholesale center, where vegetables are both sold and bought. There were so many different varieties, chief among them different types of pumpkins, and staples like bananas, bitter melons and more.
+
+{% include image.html src="sri_lanka/golden_1.jpeg" alt="golden_1" width="50%" %}{% include image.html src="sri_lanka/golden_2.jpeg" alt="golden_2" width="50%" %}
+
+We also stopped briefly at the Dambulla Golden Temple, where there is a gigantic golden Buddha, a stupa and lines of monks leading to the Buddha. 
+
+There were quite a few monkeys at the top, where people made offerings to Buddha. Prabhash also told me that this is the only temple in Sri Lanka that also has a radio station. 
+
+We stopped by the spice garden, where we saw local spices like cardamom, cinnamon, turmeric and more. 
+
+{% include image.html src="sri_lanka/spice.jpeg" alt="spice" width="50%" %}
+
+> Cinnamon has a rich history in Sri Lanka. It's produced by shaving off the tree's first layer of bark and harvesting the 2nd layer of bark underneath.
+
+We drove for about an hour, gradually gaining elevation, to Kandy, the last kingdom of Sri Lanka. 
+
+{% include image.html src="sri_lanka/wedding.jpeg" alt="wedding" width="28%" %}{% include image.html src="sri_lanka/gem.jpeg" alt="gem" width="28%" %}
+
+*Left: at the lunch stop, I learned that this is the traditional Sri Lankan wedding dress*
+
+After lunch, I attended a gem sales pitch, where I watched a documentary about how sapphires, topaz and other gemstones are mined in Sri Lanka. There is a careful process of digging a mine, filtering the mineral-bearing soil, and extracting and processing the stones. *Later that evening, I met a gentleman who frequently goes to Beijing for the gems business, so it's quite a big industry in Kandy.*
+
+{% include image.html src="sri_lanka/tooth_temple_1.jpeg" alt="tooth_temple_1" width="70%" %}
+
+The highlight of Kandy has to be the Temple of the Tooth. I learnt about the history of Buddhism in Sri Lanka from my guide, including Buddha and India's King Ashok. Buddha's tooth arrived in Sri Lanka in 300 CE, 600 years after Buddhism arrived in SL in 300 BC. The tooth became a symbol of legitimacy for the ruling king, which is why kings throughout Sri Lanka's history have guarded it.
+
+{% include image.html src="sri_lanka/tooth_temple_2.jpeg" alt="tooth_temple_2" width="50%" %}{% include image.html src="sri_lanka/tooth_temple_3.jpeg" alt="tooth_temple_3" width="50%" %}
+
+The main structure of the temple is the golden-roofed structure built by a Kandy king. It is two stories high. On the second floor stands the inner sanctum, where Buddha's tooth lies. In front of it is ivory, adding to the prestige of this location.
+
+Many people brought offerings, including traditional flowers as well as baskets they had bought.
+
+{% include image.html src="sri_lanka/tooth_temple_4.jpeg" alt="tooth_temple_4" width="50%" %}{% include image.html src="sri_lanka/tooth_temple_5.jpeg" alt="tooth_temple_5" width="50%" %}
+*Right: pahan pūjā, an offering of light*
+
+> We also saw a mannequin model of the Kandy king. The Kandy kingdom survived the Portuguese and Dutch but fell to the British in 1815, betrayed by the chiefs of Kandy.
+
+Going outside, we also visited the Magul Maduwa, the Royal Audience Hall. This is where the Kandy king made decisions with the tribal leaders. This is also where the Kandy Convention was signed, after the last king of Kandy was captured. 
+
+Finally, we ended the temple tour by lighting the oil cup to pay respects to Buddha.
+
+{% include image.html src="sri_lanka/mountain_buddha.jpeg" alt="mountain_buddha" width="50%" %}
+
+{% include image.html src="sri_lanka/hopper_1.jpeg" alt="hopper_1" width="50%" %}{% include image.html src="sri_lanka/hopper_2.jpeg" alt="hopper_2" width="50%" %}
+
+After checking into the hotel, I had some free time and walked into the city center. I found a giant food hall, where I finally got my hands on the hopper! Hoppers are amazing, crispy, crepe-like snacks whose centers are denser than their sides. For an egg hopper, they also crack an egg into the middle. Its crispy shell tastes very similar to a dosa and goes down perfectly with a condiment.
+
+Prabhash then took me to the Kandy cultural dance show (Esala Perahera), located on the second floor of a hotel. 
+
+{% include image.html src="sri_lanka/esala_perahera_1.jpeg" alt="esala_perahera_1" width="50%" %}{% include image.html src="sri_lanka/esala_perahera_2.jpeg" alt="esala_perahera_2" width="50%" %}
+
+The show was led by the heavy, special drums, which were also the main instruments. In turn, dancers came out to tell their own stories with their unique dance styles.
+
+{% include image.html src="sri_lanka/esala_perahera_3.jpeg" alt="esala_perahera_3" width="50%" %}{% include image.html src="sri_lanka/esala_perahera_4.jpeg" alt="esala_perahera_4" width="28%" %}
+*Left: Raksha mask, the actor portraying a supernatural deity*
+
+A few dancers wore clothes and danced like peacocks. Others moved like elephants or butterflies. Some performed tricks with spinning plates and more. One of the dancers also had a traditional raksha mask, channeling the spirit protectors.
+
+After the dance, we went downstairs for the fire show, where dancers ate fire and walked across the fire to the sound of the drums and a trumpet.
+
+I really enjoyed the show as it was very visual, and the dance was quite unique.
+
+{% include image.html src="sri_lanka/kandy_1.jpeg" alt="kandy_1" width="28%" %}{% include image.html src="sri_lanka/kandy_2.jpeg" alt="kandy_2" width="50%" %}
+*Right: Kandy Lake*
+
+After the show, I ended the night by exploring downtown Kandy and snapping a photo of Kandy Lake. From the mountain, I also photographed the Temple of the Tooth in the evening lights.
 
 ### Day 5 — Sun Nov 29
 
