@@ -215,7 +215,7 @@ After my turn at driving, I got dropped off at the town of Habarana and walked a
 
 {% include image.html src="sri_lanka/market_1.jpeg" alt="market_1" width="50%" %}{% include image.html src="sri_lanka/market_2.jpeg" alt="market_2" width="50%" %}
 
-On our way to Kandy, Prabhash and I started the day at the farmers' wholesale center, where vegetables are both sold and bought. There were so many different varieties, chief among them different types of pumpkins, and staples like bananas, bitter melons and more.
+On our way to Kandy, Prabhash and I started the day at the farmers' wholesale center, where vegetables are both sold and bought. There were so many different varieties, chief among them different types of pumpkins (it's pumpkin harvest season here in SL), and staples like bananas, bitter melons and more.
 
 {% include image.html src="sri_lanka/golden_1.jpeg" alt="golden_1" width="50%" %}{% include image.html src="sri_lanka/golden_2.jpeg" alt="golden_2" width="50%" %}
 
@@ -243,14 +243,14 @@ The highlight of Kandy has to be the Temple of the Tooth. I learnt about the his
 
 {% include image.html src="sri_lanka/tooth_temple_2.jpeg" alt="tooth_temple_2" width="50%" %}{% include image.html src="sri_lanka/tooth_temple_3.jpeg" alt="tooth_temple_3" width="50%" %}
 
-The main structure of the temple is the golden-roofed structure built by a Kandy king. It is two stories high. On the second floor stands the inner sanctum, where Buddha's tooth lies. In front of it is ivory, adding to the prestige of this location.
+The main temple is the golden-roofed structure built by a Kandy king. It is two stories high. On the second floor stands the inner sanctum, where Buddha's tooth lies. In front of it is ivory, adding to the prestige of this location.
 
 Many people brought offerings, including traditional flowers as well as baskets they had bought.
 
 {% include image.html src="sri_lanka/tooth_temple_4.jpeg" alt="tooth_temple_4" width="50%" %}{% include image.html src="sri_lanka/tooth_temple_5.jpeg" alt="tooth_temple_5" width="50%" %}
 *Right: pahan pūjā, an offering of light*
 
-> We also saw a mannequin model of the Kandy king. The Kandy kingdom survived the Portuguese and Dutch but fell to the British in 1815, betrayed by the chiefs of Kandy.
+> We also saw a mannequin model of the Kandy king. The Kandy kingdom survived the Portuguese and Dutch but fell to the British in 1815. The king was betrayed by the chiefs of Kandy. I imagine the chiefs did not fully foresee what trading their local king for King George III would mean.
 
 Going outside, we also visited the Magul Maduwa, the Royal Audience Hall. This is where the Kandy king made decisions with the tribal leaders. This is also where the Kandy Convention was signed, after the last king of Kandy was captured. 
 
@@ -280,7 +280,7 @@ I really enjoyed the show as it was very visual, and the dance was quite unique.
 {% include image.html src="sri_lanka/kandy_1.jpeg" alt="kandy_1" width="28%" %}{% include image.html src="sri_lanka/kandy_2.jpeg" alt="kandy_2" width="50%" %}
 *Right: Kandy Lake*
 
-After the show, I ended the night by exploring downtown Kandy and snapping a photo of Kandy Lake. From the mountain, I also photographed the Temple of the Tooth in the evening lights.
+After the show, I ended the night by exploring downtown Kandy and snapping a photo of Kandy Lake, as well as the Temple of the Tooth in the evening lights.
 
 ### Day 5 — Sun Nov 29
 
