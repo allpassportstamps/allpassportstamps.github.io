@@ -14,7 +14,8 @@ Sri Lanka is my first country in South Asia. Ms. Q was here almost 10 years ago,
 * Lanka means land, and Sri means esteemed; it was previously Ceylon and is now Sri Lanka
 * There are Buddha statues everywhere, at road intersections, around bus stations, in cars as tiny Buddhas, and in the big temples
 * Restaurants are called "hotels"; coconuts here are golden, not green
-* There are stray dogs everywhere and it's hard to avoid them sleeping on the road
+* There are stray dogs everywhere and it's hard to avoid them lying on the road
+* For a country that the media portrays as in the shadows of a civil war and an economic crisis, the people are kind, highly literate, and a life expectancy on par with the US
 
 Placeholder
 
@@ -262,7 +263,7 @@ Finally, we ended the temple tour by lighting the oil cup to pay respects to Bud
 
 After checking into the hotel, I had some free time and walked into the city center. I found a giant food hall, where I finally got my hands on the hopper! Hoppers are amazing, crispy, crepe-like snacks whose centers are denser than their sides. For an egg hopper, they also crack an egg into the middle. Its crispy shell tastes very similar to a dosa and goes down perfectly with a condiment.
 
-Prabhash then took me to the Kandy cultural dance show (Esala Perahera), located on the second floor of a hotel. 
+Prabhash then took me to the Kandy cultural dance show (Kandy has an annual August festival show called Esala Perahera), located on the second floor of a hotel. 
 
 {% include image.html src="sri_lanka/esala_perahera_1.jpeg" alt="esala_perahera_1" width="50%" %}{% include image.html src="sri_lanka/esala_perahera_2.jpeg" alt="esala_perahera_2" width="50%" %}
 
