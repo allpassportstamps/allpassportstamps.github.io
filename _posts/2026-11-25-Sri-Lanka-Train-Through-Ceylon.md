@@ -1,8 +1,9 @@
 ---
-title: PLACEHOLDER
+title: Sri Lanka Train Through Ceylon
 layout: post
 date: 2026-11-25 00:00:00 +0000
-description: PLACEHOLDER
+description: Sri Lanka Train Through Ceylon
+img: sri_lanka/train_6.jpeg
 tags: [Asia]
 published: true
 ---
@@ -16,6 +17,7 @@ Sri Lanka is my first country in South Asia. Ms. Q was here almost 10 years ago,
 * Restaurants are called "hotels"; coconuts here are golden, not green
 * There are stray dogs everywhere and it's hard to avoid them lying on the road
 * For a country that the media portrays as in the shadows of a civil war and an economic crisis, the people are kind, highly literate, and a life expectancy on par with the US
+* Sri Lankan politeness is using right hand to hand over money palm up and having left hand over the right arm.
 
 Placeholder
 
@@ -236,7 +238,7 @@ We drove for about an hour, gradually gaining elevation, to Kandy, the last king
 
 *Left: at the lunch stop, I learned that this is the traditional Sri Lankan wedding dress*
 
-After lunch, I attended a gem sales pitch, where I watched a documentary about how sapphires, topaz and other gemstones are mined in Sri Lanka. There is a careful process of digging a mine, filtering the mineral-bearing soil, and extracting and processing the stones. *Later that evening, I met a gentleman who frequently goes to Beijing for the gems business, so it's quite a big industry in Kandy.*
+After lunch, I attended a gem sales pitch, where I watched a documentary about how sapphires, topaz and other gemstones are mined in Sri Lanka. There is a careful process of digging a mine, filtering the mineral-bearing soil, and extracting and processing the stones. *Later that evening, I met a gentleman who frequently goes to Beijing for the gem business, so it's quite a big industry in Kandy.*
 
 {% include image.html src="sri_lanka/tooth_temple_1.jpeg" alt="tooth_temple_1" width="70%" %}
 
@@ -261,7 +263,7 @@ Finally, we ended the temple tour by lighting the oil cup to pay respects to Bud
 
 {% include image.html src="sri_lanka/hopper_1.jpeg" alt="hopper_1" width="50%" %}{% include image.html src="sri_lanka/hopper_2.jpeg" alt="hopper_2" width="50%" %}
 
-After checking into the hotel, I had some free time and walked into the city center. I found a giant food hall, where I finally got my hands on the hopper! Hoppers are amazing, crispy, crepe-like snacks whose centers are denser than their sides. For an egg hopper, they also crack an egg into the middle. Its crispy shell tastes very similar to a dosa and goes down perfectly with a condiment.
+After checking into the hotel, I had some free time and walked into the city center. I found a giant food hall, where I finally got my hands on the hopper! Hoppers are amazing, crispy, crepe-like snacks whose centers are denser than their sides. For an egg hopper, they also crack an egg into the middle. Its crispy shell tastes very similar to that of a dosa and goes down perfectly with a condiment.
 
 Prabhash then took me to the Kandy cultural dance show (Kandy has an annual August festival show called Esala Perahera), located on the second floor of a hotel. 
 
@@ -283,7 +285,193 @@ I really enjoyed the show as it was very visual, and the dance was quite unique.
 
 After the show, I ended the night by exploring downtown Kandy and snapping a photo of Kandy Lake, as well as the Temple of the Tooth in the evening lights.
 
-### Day 5 — Sun Nov 29
+### Day 5 - Tea country and train to Ella
+
+We headed out of Kandy and towards the windy hills of Nuwara Eliya. 
+
+{% include image.html src="sri_lanka/view_1.jpeg" alt="view_1" width="50%" %}{% include image.html src="sri_lanka/road_1.jpeg" alt="road_1" width="50%" %}
+
+This is tea country.
+
+But first, it wasn’t so easy... The roads are winding, and I got seriously carsick over the next 2 hours.
+
+{% include image.html src="sri_lanka/ramboda_1.jpeg" alt="ramboda_1" width="50%" %}{% include image.html src="sri_lanka/ramboda_2.jpeg" alt="ramboda_2" width="50%" %}
+
+Our first stop came just in time at Ramboda Falls. It took a good 20 minutes to hike up under the canopy of bamboo stalks and follow the curve towards the waterfall. Right by the waterfall, a lady was carefully plucking tea leaves into her basket, unbothered by the sound of rushing water.
+
+There is tea estate after tea estate -- every plantation is offering tastings, factory tours and tea-making classes on the winding roads. Occasionally we'd see restaurants and fruit stands selling vegetables. **The rolling green hills are absolutely beautiful.**
+
+{% include image.html src="sri_lanka/parrot.jpeg" alt="parrot" width="30%" %}
+
+Prabhash and I visited Bluefield Tea, a 105-year-old institution. A lady guided me through the process of tea making step by step. 
+
+{% include image.html src="sri_lanka/tea_1.jpeg" alt="tea_1" width="50%" %}{% include image.html src="sri_lanka/tea_2.jpeg" alt="tea_2" width="50%" %}
+
+We started from the rolling hills of uniform green tea trees. She taught me that the fresh young leaves are collected by hand and harvested by women for 8 hours a day, which yields about 20 kg of leaves.
+
+{% include image.html src="sri_lanka/tea_3.jpeg" alt="tea_3" width="50%" %}{% include image.html src="sri_lanka/tea_4.jpeg" alt="tea_4" width="50%" %}
+
+We then headed to the tea factory, where we saw the industrial processing steps for making tea.
+
+1. drying 
+2. rolling 
+3. sieving 
+4. fermenting (3 hrs, only black tea) 
+5. drying 
+6. separating black and brown colors 
+
+This ultimately yields 6 different types of black tea based on the size of the leaves -- the smaller the size, the stronger the tea / caffeine.
+
+After having my own cup of tea, we headed to Nuwara Eliya. 
+
+{% include image.html src="sri_lanka/pluck_1.jpeg" alt="pluck_1" width="50%" %}{% include image.html src="sri_lanka/pluck_2.jpeg" alt="pluck_2" width="50%" %}
+
+The next hour or so was honestly a blur. I had gotten so carsick that I honestly thought I would throw up. Nuwara Eliya was a blur, but I do remember the British architecture in the hills of Sri Lanka -- Queen's Park stood there, with posh folks all around. 
+
+Right by the city is its train station, Nanu Oya station. Here Prabhash got me a 3rd class seat for the afternoon train. As it's 3rd class, it was "battle time" as Prabhash said, because there are more people than seats and there are no reservations. 
+
+{% include image.html src="sri_lanka/train_1.jpeg" alt="train_1" width="50%" %}{% include image.html src="sri_lanka/train_2.jpeg" alt="train_2" width="50%" %}
+
+The train rolled in at around 1:30pm. Everyone immediately lined up in front of its doors. Then for the next 25 mins, folks painfully stood by the train shoulder to shoulder, trying to fight for a seat, while the cleaning staff and the tour guides would wave at each other.
+
+Then it happened -- the doors opened -- immediately, a French lady got pushed down and said a loud "HEYYY!" I honestly thought that it was a stampede.
+
+Prabhash got me a window seat on the left side of the train. I didn't realize it then, but I think I got close to the BEST possible seat.
+
+All the seats were immediately taken by 1:56pm. The train didn't start moving until 2:30. Many tourists (many of whom I think were in their late 60s) came late and stood clinging to the handlebars...
+
+{% include image.html src="sri_lanka/train_3.jpeg" alt="train_3" width="50%" %}{% include image.html src="sri_lanka/train_4.jpeg" alt="train_4" width="28%" %}
+
+The train started moving. It was loud, but the scenery was stunning. The beautiful tea farms, the rolling hills, the tunnels, the fog, the wind -- everything was an experience.
+
+{% include image.html src="sri_lanka/train_5.jpeg" alt="train_5" width="50%" %}{% include image.html src="sri_lanka/train_6.jpeg" alt="train_6" width="50%" %}
+
+We went through quite a few stations, gaining elevation first, then winding downhill through a forest.
+
+The tunnels were quite an experience. Darkness, then a sudden light. Sometimes what greets you on the other side is a view of loose rock walls and no views, but other times, wow, you are greeted by the light at the end of the tunnel, as the proverbial saying goes. 
+
+{% include image.html src="sri_lanka/train_7.jpeg" alt="train_7" width="50%" %}{% include image.html src="sri_lanka/train_8.jpeg" alt="train_8" width="50%" %}
+
+I sat beside this passionate French uncle, who had an extender and would place his phone outside for a 360-degree view. 
+
+{% include image.html src="sri_lanka/train_9.jpeg" alt="train_9" width="50%" %}
+
+A German passenger got off at an earlier station than me, asked for my phone, and took a wonderful photo of me from outside the train to remember this trip by.
+
+As time passed, the foggy forest was replaced by hills of tea country. We passed through something like 8 stations. At each station, there were stray dogs that were fed by passengers (I did my part haha), locals who were getting on and off, as well as vendors pushing carts around the wagon.
+
+{% include image.html src="sri_lanka/train_10.jpeg" alt="train_10" width="50%" %}{% include image.html src="sri_lanka/train_11.jpeg" alt="train_11" width="50%" %}
+
+At last, we made our way to Ella, and a sea of tourists who had become friends said their goodbyes. I said goodbye to the French couple who had sat at our table. 
+
+What a beautiful train ride through the tea fields that gave Ceylon tea its name. As I got out of Ella station, I thanked Prabhash profusely for giving me this privilege to experience Sri Lanka this way. 
+
+{% include image.html src="sri_lanka/hotel.jpeg" alt="hotel" width="50%" %}
+
+I checked into my hotel and was happy to find an amazing mountain view.
+
+After walking for around 10 minutes, I got to explore Ella as the sky turned dark. Ella takes about 10 minutes to walk from end to end, with practically only tourists. Once a small tea town, it has now become a hub for expats.
+
+{% include image.html src="sri_lanka/ella.jpeg" alt="ella" width="50%" %}{% include image.html src="sri_lanka/lamprais.jpeg" alt="lamprais" width="50%" %}
+
+The town was super happening -- Roti Hut was selling all sorts of weird rotis, like the cheese banana roti -- tea shops with the name Ceylon somewhere in there -- restaurants and clubs and bars and more.
+
+I had the lamprais, a dish that I had my eye on for a long time. Lamprais is essentially rice and curry wrapped in a banana leaf, but with a smokiness fit for a special occasion.
+
+> Lamprais is a Dutch Burgher parcel. The rice and curry are packed and baked in the leaves. The flavors melt into each other and get a smoky note as well. 
+
+I really hope that I can try this again (it is quite similar to the nasi lemak from Malaysia which can also be wrapped in banana leaves).
 
 ### Day 6 — Mon Nov 30
 
+I am not usually one for sunrises. However, there's a first for everything! (Plus I have been jet-lagged and waking up at 4am every day).
+
+{% include image.html src="sri_lanka/adam_1.jpeg" alt="adam_1" width="50%" %}
+
+At 5am, Prabhash dropped me off at the start of Little Adam's Peak trailhead. In the darkness with some street lights, the tourist group hiked up the peak. It took around 30 mins of low-intensity climbing -- although the surrounding hotels and ziplines are too commercial for my taste.
+
+As I reached the summit, I could see a sliver of light breaking the darkness. 
+
+All of us travelers waited and waited.
+
+{% include image.html src="sri_lanka/adam_2.jpeg" alt="adam_2" width="50%" %}{% include image.html src="sri_lanka/adam_3.jpeg" alt="adam_3" width="50%" %}
+
+Then suddenly, a small bright orange ball rose from the mountains, and the next thing I knew, the sun was up. The true sunrise lasted maybe 2 mins, ephemeral but beautiful.
+
+Tbh, I'd love to do a sunrise again. It's quite something to start off your day in the darkness and greet the sun for a change.
+
+Stray dogs accompanied me down the mountain, and Prabhash took me back to the hotel for breakfast and checkout.
+
+Our next stop was the famous Nine Arches Bridge. The bridge is in the jungle with tea plantations on either side. It is built from stone, brick and cement, with almost no steel because of the WWI steel shortage. This was back when Ella was a tiny tea town and the railway was needed to get tea to Colombo.
+
+{% include image.html src="sri_lanka/nine_1.jpeg" alt="nine_1" width="50%" %}{% include image.html src="sri_lanka/nine_2.jpeg" alt="nine_2" width="50%" %}
+
+The hike itself took around 20 minutes each way, but the bridge is absolutely stunning. One end emerges from the tunnel, and the other curves towards the jungle. 
+
+Tourists (a lot of Russians and French people, actually) were slowly crossing the bridge on the train tracks, as well as going down the sides to get a better angle of this marvel.
+
+Next were the famous Ravana Falls, which I had only glimpsed the previous day from the train. There is no hiking like at Ramboda Falls, but the stop offers an incredibly high vertical waterfall that drops down in segments.
+
+There was an artist singing Shakira's Waka Waka, and everyone loved it! 
+
+{% include image.html src="sri_lanka/ravana_1.jpeg" alt="ravana_1" width="28%" %}{% include image.html src="sri_lanka/ravana_2.jpeg" alt="ravana_2" width="50%" %}
+
+I climbed closer to the rocks and felt the tiny water droplets and the scale of the waterfall as I stood at its foot.
+
+Then came quite a long ride, first down the mountain, then through central and southern Sri Lanka. 
+
+> We entered the highway and there were these signs that read: Danger Peacocks Ahead.
+
+{% include image.html src="sri_lanka/paddy_1.jpeg" alt="paddy_1" width="50%" %}{% include image.html src="sri_lanka/paddy_2.jpeg" alt="paddy_2" width="50%" %}
+
+We came across these gorgeous rice paddy fields. There are these mud walls, and a few cm of water is used to drown weeds and keep the temperature cool. Farmers were working in the fields, and white birds were waiting for their meal of worms.
+
+Did you know that there are hundreds of water reservoirs in SL? They are filled in the rainy season and used in the dry season for growing crops. And it's been this way since the ancient kings constructed these reservoirs.
+
+Because we were making good time for the day, I chose to visit Weligama as an extra stop as it was on the way.
+
+{% include image.html src="sri_lanka/welingama_1.jpeg" alt="welingama_1" width="50%" %}{% include image.html src="sri_lanka/welingama_2.jpeg" alt="welingama_2" width="50%" %}
+
+Weligama is a very popular surfing town down the coast of SL. Right away, I noticed that many boys were wearing caps, and women had their heads covered. This is a very Muslim-dominated area (tiny area only, because of past Muslim traders).
+
+There are waves of surfing shops offering to teach by the beach. There are also many seafood restaurants where you look at the catch and they cook it for you, including giant crabs, lobster and all kinds of cool fish. I also learned about the dried fish that locals prepared as well for the likes of fish curry.
+
+There are quite a few Buddha statues by the beach, a combination I had not associated in the past.
+
+{% include image.html src="sri_lanka/boat_dock.jpeg" alt="boat_dock" width="50%" %}
+
+On the way to our next stop, we came across the fishing boats. There were at least 50 docked in the harbor. I greeted a friendly fisherman who seemed to be patching up his boat.
+
+Our next stop was to see the stilt fishermen. Stilt fishing is something quite unique and beautiful to watch. It simply looks effortless. It's minimal -- no engine, no net, just a guy with a rod.
+
+{% include image.html src="sri_lanka/stilt_1.jpeg" alt="stilt_1" width="50%" %} {% include image.html src="sri_lanka/stilt_2.jpeg" alt="stilt_2" width="50%" %}
+
+> The fisherman drives a very long wooden pole into the coral reefs, with a crossbar at the top for sitting. The height is the trick here, so that his shadow doesn't fall on the water and scare off the fish. This is only native to Sri Lanka, and is dying because of the destruction of the reefs. There are estimates that only 150 such stilt fishermen remain (and quite a few are here for tourism nowadays). 
+
+After that, we went to the sea turtle hatchery. Here, eggs are incubated to prevent sea turtle eggs from getting eaten by birds and iguanas. There is a special bin of many tiny 2-day-old baby turtles, as well as quite a few big ones that have been rescued.
+
+{% include image.html src="sri_lanka/hatchery_1.jpeg" alt="hatchery_1" width="50%" %}{% include image.html src="sri_lanka/hatchery_2.jpeg" alt="hatchery_2" width="50%" %}
+*Right: A couple from SG said something along the lines of “Let the Hunger Games begin” as they decided which one to rescue.*
+
+They have a really funny and sad business model where you pay $10 USD to release a 2-day-old baby turtle into the wild. This is so capitalistic that it’s entirely funded by tourists. The cynic in me is thinking that they should pay children $0.50 per egg that they can find in the sand.
+
+My last stop in Sri Lanka was Galle Fort. The fort is gigantic and housed people of all sorts of origins across quite a few blocks back in the day. Nowadays it is mostly touristic, but many government functions still happen here.
+
+{% include image.html src="sri_lanka/galle_1.jpeg" alt="galle_1" width="50%" %}{% include image.html src="sri_lanka/galle_2.jpeg" alt="galle_2" width="50%" %}
+*Right: tiny crabs of all sizes on the rocks by the fort wall. I had never known that crabs could climb so fast*
+
+I visited the museum to learn about the transitions from the Portuguese to the Dutch to the British, as well as Sri Lankans' fighting styles using guns during colonial times. I learnt that this exact fort is where Portuguese soldiers first landed in Sri Lanka.
+
+{% include image.html src="sri_lanka/galle_3.jpeg" alt="galle_3" width="50%" %}{% include image.html src="sri_lanka/galle_4.jpeg" alt="galle_4" width="28%" %}
+
+As the evening drew closer, I spoke with a hustler who was selling vintage Dutch VOC coins and British Ceylon coins. I got a set as a souvenir.
+
+{% include image.html src="sri_lanka/galle_5.jpeg" alt="galle_5" width="50%" %}{% include image.html src="sri_lanka/galle_6.jpeg" alt="galle_6" width="28%" %}
+
+It was only fitting that my last meal in Sri Lanka was rice and curry in the Fort. The spicy coconut sambal and curries are absolutely why I love Sri Lanka!
+
+{% include image.html src="sri_lanka/galle_7.jpeg" alt="galle_7" width="50%" %}{% include image.html src="sri_lanka/galle_8.jpeg" alt="galle_8" width="50%" %}
+
+As the sky darkened, so did my time in Ceylon. Prabhash drove me to the Colombo airport near Negombo in the rain and gave me a big hug as we said our goodbyes.
+
+{% include image.html src="sri_lanka/ceylon.jpeg" alt="ceylon" width="50%" %}
