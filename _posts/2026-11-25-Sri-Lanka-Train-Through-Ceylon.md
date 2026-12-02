@@ -19,8 +19,6 @@ Sri Lanka is my first country in South Asia. Ms. Q was here almost 10 years ago,
 * For a country that the media portrays as in the shadows of a civil war and an economic crisis, the people are kind, highly literate, and a life expectancy on par with the US
 * Sri Lankan politeness is using right hand to hand over money palm up and having left hand over the right arm.
 
-Placeholder
-
 ### Day 1 — Scammed in Colombo
 
 Landing in the morning, I dropped off my bag at the hotel and started walking towards the fort, my first destination. 
