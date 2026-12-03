@@ -1,0 +1,90 @@
+.lightbox-trigger {
+  cursor: zoom-in;
+}
+
+.lightbox-trigger:focus-visible {
+  outline: 3px solid #263959;
+  outline-offset: -3px;
+}
+
+.lightbox-trigger.lightbox-pointer-focus:focus {
+  outline: none;
+}
+
+.photo-lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 64px 20px 20px;
+  border: 0;
+  background: rgba(0, 0, 0, 0.9);
+  overflow: hidden;
+}
+
+.photo-lightbox[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-lightbox::backdrop {
+  background: transparent;
+}
+
+.photo-lightbox-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  color: white;
+}
+
+.photo-lightbox-close {
+  position: absolute;
+  top: max(10px, env(safe-area-inset-top));
+  right: max(10px, env(safe-area-inset-right));
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #fff;
+  font-size: 0;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.photo-lightbox-close::before,
+.photo-lightbox-close::after {
+  content: '';
+  position: absolute;
+  top: 21px;
+  left: 10px;
+  width: 24px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.photo-lightbox-close::after {
+  transform: rotate(-45deg);
+}
+
+.photo-lightbox-close:hover,
+.photo-lightbox-close:focus-visible {
+  opacity: 1;
+}
+
+.photo-lightbox-close:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
