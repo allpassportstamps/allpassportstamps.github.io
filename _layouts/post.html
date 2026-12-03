@@ -19,7 +19,9 @@ layout: main
         <h1 class="page-title">{{page.title}}</h1>
         <div class="page-date"><span>{{page.date | date: '%Y, %b %d'}}&nbsp;&nbsp;&nbsp;&nbsp;</span></div>
       </header>
-      {{content | markdownify}}
+      <div class="post-body">
+        {{content | markdownify}}
+      </div>
       <div style="cursor: pointer;" onclick="window.location.href='https://1e4c0aee.sibforms.com/serve/MUIFAISv8hxNj2VEl3yL8cMXePS3Vh_4DmlSDRKrpPBgKSJ0esuVt9US38vEt18vfGE1Ob0jPFpxj-XFUSHoYIoJ5sUzr7a_GZlnu4U8YzBh_LB5532n3UhFsujdxfp590HG5g5Tq36ZCZsfFfp6NIGHPnezisE_rKnGbxjJKRImSle1CCddxpocFcyzRKPbLM4ycQRoEtD0Vgh4';">
         <b><p>[Receive future updates]</p></b>
       </div>
@@ -40,3 +42,4 @@ layout: main
   </div> <!-- End Page Content -->
 </article> <!-- End Article Page -->
 <script src="{{ '/assets/js/lightbox.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/post-navigation.js' | relative_url }}" defer></script>
