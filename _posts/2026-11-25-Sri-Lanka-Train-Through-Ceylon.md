@@ -380,7 +380,7 @@ I had the lamprais, a dish that I had my eye on for a long time. Lamprais is ess
 
 I really hope that I can try this again (it is quite similar to the nasi lemak from Malaysia which can also be wrapped in banana leaves).
 
-### Day 6 — Mon Nov 30
+### Day 6 - Galle and beaches
 
 I am not usually one for sunrises. However, there's a first for everything! (Plus I have been jet-lagged and waking up at 4am every day).
 
