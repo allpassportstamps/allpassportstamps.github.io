@@ -14,17 +14,17 @@ The white continent. Ms. Q and I are on our once in a life time honey moon cruis
 
 ### Day 1 — See you later Ushuaia
 
-{% include image.html src="Antarctica/ship_1.jpeg" alt="ship_1" width="50%" %}{% include image.html src="Antarctica/ship_2.jpeg" alt="ship_2" width="50%" %}
+{% include image.html src="antarctica/ship_1.jpeg" alt="ship_1" width="50%" %}{% include image.html src="antarctica/ship_2.jpeg" alt="ship_2" width="50%" %}
 
 After getting off the catamaran at around 5pm, Ms. Q and I check into our ship, the Resolution, along with the all the 140 passengers onboard. 
 
-{% include image.html src="Antarctica/group_1.jpeg" alt="group_1" width="50%" %}
+{% include image.html src="antarctica/group_1.jpeg" alt="group_1" width="50%" %}
 
 We got together for a drill with the life jacket, briefing and head to dinner for a quiet evening ending at around 9.
 
 Our cruise have a fairly bimodal age distribution, quite a few young folks, mid career folks, as well as retirees. There are 8 floors to the slip, with 3 to 8 accessible by the passengers. Most of us are from the US, with quite a few from SF Bay Area and New York.
 
-{% include image.html src="Antarctica/captain.jpeg" alt="captain" width="50%" %}{% include image.html src="Antarctica/igloo_1.jpeg" alt="igloo_1" width="50%" %}
+{% include image.html src="antarctica/captain.jpeg" alt="captain" width="50%" %}{% include image.html src="antarctica/igloo_1.jpeg" alt="igloo_1" width="50%" %}
 *Left: The captain eating with another group; Right: You can book a night in the Igloo*
 
 The ship rocked Ms. Q and I to sleep, while it was bright day light outside.
@@ -38,13 +38,13 @@ The ship rocked Ms. Q and I to sleep, while it was bright day light outside.
 
 Ms. Q and I woke up to a ship swinging back and forth. Pople would walk in zig zag patterns because of the wave's effects on our balances. 
 
-{% include image.html src="Antarctica/control_1.jpeg" alt="control_1" width="50%" %}{% include image.html src="Antarctica/control_2.jpeg" alt="control_2" width="50%" %}
+{% include image.html src="antarctica/control_1.jpeg" alt="control_1" width="50%" %}{% include image.html src="antarctica/control_2.jpeg" alt="control_2" width="50%" %}
 
 And this is the nice version of the drake, named after Francis Drake, who sought after the Strait of Magellan.
 
 We visited every inch of the cruise ship today, from the bridge deck on the 7th, to the ice berge lounge for lectures on the 6th, and sauna on the 8th along with the library.
 
-{% include image.html src="Antarctica/marine.jpeg" alt="marine" width="50%" %}{% include image.html src="Antarctica/shakleton_1.jpeg" alt="shakleton_1" width="50%" %}
+{% include image.html src="antarctica/marine.jpeg" alt="marine" width="50%" %}{% include image.html src="antarctica/shakleton_1.jpeg" alt="shakleton_1" width="50%" %}
 
 We had a lesson about the birds like albatross, penguins, a lession about the history of Australis Incognito exploration, of the famous people like Amundson, Shakleton, Scott, as well as the whalers and seal hunters who had been around the area for many years as well.
 
@@ -227,7 +227,7 @@ In the afternoon, we also took a photography class about how to use our phones b
 
 Ms. Q and I enjoyed the sauna, pool and time in the library on the afternoon.
 
-{% include image.html src="Antarctica/sea_1.jpeg" alt="sea_1" width="50%" %}{% include image.html src="Antarctica/rest_1.jpeg" alt="rest_1" width="28%" %}
+{% include image.html src="antarctica/sea_1.jpeg" alt="sea_1" width="50%" %}{% include image.html src="antarctica/rest_1.jpeg" alt="rest_1" width="28%" %}
 *Right: The Norwegen explorer Amundsen who first reached the south pole over Scott*
 
 For dinner, we chit chatted with our ship's historian, Stephen, and our rock-star geologist, Jean.
@@ -350,7 +350,7 @@ Three types of ice: **sea ice**, **continental ice** (ice sheets and glaciers), 
   - Either way, thaw releases carbon, which warms, which thaws more: a **positive feedback** with no obvious off switch. This, not collapsing buildings, is what scientists fear most from permafrost thaw.
 </details>
 
-{% include image.html src="Antarctica/glaceology.jpeg" alt="glaceology" width="50%" %}{% include image.html src="Antarctica/kilii.jpeg" alt="kilii" width="28%" %}
+{% include image.html src="antarctica/glaceology.jpeg" alt="glaceology" width="50%" %}{% include image.html src="antarctica/kilii.jpeg" alt="kilii" width="28%" %}
 
 In the afternoon, Kiliii, our guest National Geography person, spoke about the various assignments he had done, from encouters with the orcas, to the Greenland whales. 
 
@@ -417,11 +417,11 @@ Kiliii is a National Geographic photographer and storyteller, on assignment on t
 
 Kilii, the whale singer, was in the middle of his presentation, when suddenly, we saw LAND in the distance. Everyone was barely paying attention and shifted their gaze to the window! This was a new sight, and a new continent. For me, my 7th continent.
 
-{% include image.html src="Antarctica/birthday.jpeg" alt="birthday" width="50%" %}
+{% include image.html src="antarctica/birthday.jpeg" alt="birthday" width="50%" %}
 
 Ms. Q and I spent a lot of time on the Bridge, where the sailing crew and the naturalists usually hang out. 
 
-{% include image.html src="Antarctica/channel_1.jpeg" alt="channel_1" width="80%" %}
+{% include image.html src="antarctica/channel_1.jpeg" alt="channel_1" width="80%" %}
 
 There were two birthdays! The Philippino crew band sang happy birthday for one of the officers from Panama, and one of the lesser known crew member in the background of the glaciers. Ukeleles, clapping -- it was a great time!
 
@@ -429,7 +429,7 @@ Land ho! We crossed the Lemaire channel and saw the giant mountains and ice berg
 
 We spotted the pod of orcas first (type b) off the distance. Suddenly a penguin appeared under water beside our ships!
 
-{% include image.html src="Antarctica/channel_2.jpeg" alt="channel_2" width="50%" %}{% include image.html src="Antarctica/channel_3.jpeg" alt="channel_3" width="50%" %}
+{% include image.html src="antarctica/channel_2.jpeg" alt="channel_2" width="50%" %}{% include image.html src="antarctica/channel_3.jpeg" alt="channel_3" width="50%" %}
 
 We can see penguins resting on rocks and ice everywhere. Huge colonies of gentoo penguins too! We even saw a curious leopard seal who was curious about the ship poke its head out of the water for a couple of minutes, and during dinner, we saw a pod of humpback whale with the blow and signature tail. 
 
@@ -456,44 +456,44 @@ We crossed the channel, and were giving an evening briefing.
 - The plan pairs a walk ashore to the hut with a **Zodiac cruise among the ice** around the island — seals and penguins possible — and, conditions allowing later in the day, a chance to **stand on the frozen ocean**: walking on sea ice itself.
 </details>
 
-{% include image.html src="Antarctica/zodiac_0.jpeg" alt="zodiac_0" width="50%" %}{% include image.html src="Antarctica/zodiac_1.jpeg" alt="zodiac_1" width="28%" %}
+{% include image.html src="antarctica/zodiac_0.jpeg" alt="zodiac_0" width="50%" %}{% include image.html src="antarctica/zodiac_1.jpeg" alt="zodiac_1" width="28%" %}
 
 After dinner, we went on our first zodiac cruise with 10 folks total + James, our expedition leader. 
 
 We saw an ice berg capsize and right size itself after a boom.
 
-{% include image.html src="Antarctica/ice_blue.jpeg" alt="ice_blue" width="50%" %}
+{% include image.html src="antarctica/ice_blue.jpeg" alt="ice_blue" width="50%" %}
 
 We saw crystal blue ice bergs, colonies of penguins on the non-white lands, where they lay their eggs, and so many humpback whale spouting right in front of our ships.
 
-{% include image.html src="Antarctica/colony_1.jpeg" alt="colony_1" width="50%" %}{% include image.html src="Antarctica/colony_2.jpeg" alt="colony_2" width="50%" %}
+{% include image.html src="antarctica/colony_1.jpeg" alt="colony_1" width="50%" %}{% include image.html src="antarctica/colony_2.jpeg" alt="colony_2" width="50%" %}
 
 Our sister ship, the Endurance, and us, the Resolution, went face to face, and our zodiac even went in front of them to say hi.
 
 Just as I was about to get off the zodiac, my ring slipped off of my hand... phew, thank goodness that it landed inside the boat!
 
-{% include image.html src="Antarctica/arch_1.jpeg" alt="arch_1" width="50%" %}{% include image.html src="Antarctica/zodiac_2.jpeg" alt="zodiac_2" width="50%" %}
+{% include image.html src="antarctica/arch_1.jpeg" alt="arch_1" width="50%" %}{% include image.html src="antarctica/zodiac_2.jpeg" alt="zodiac_2" width="50%" %}
 
 ### Day 4 - Ice walk, Seals and Whales
 
 Ms. Q and I woke up to the sound of the ship breaking the ice with a deep clinging sound. 
 
-{% include image.html src="Antarctica/ice.jpeg" alt="ice" width="50%" %}{% include image.html src="Antarctica/hut.jpeg" alt="hut" width="50%" %}
+{% include image.html src="antarctica/ice.jpeg" alt="ice" width="50%" %}{% include image.html src="antarctica/hut.jpeg" alt="hut" width="50%" %}
 
 We are officially in the antarctic circle, meaning that the sun is up 24 hours a day. Wandering on the bridge deck, a tiny research hut with 2 antennas appeared on the horizon, this is the W research station built and abandoned by the British.
 
 We went on our zodiac ride around the ocean. 
 
-{% include image.html src="Antarctica/penguine_1.jpeg" alt="penguine_1" width="28%" %}{% include image.html src="Antarctica/chocolate.jpeg" alt="chocolate" width="50%" %}
+{% include image.html src="antarctica/penguine_1.jpeg" alt="penguine_1" width="28%" %}{% include image.html src="antarctica/chocolate.jpeg" alt="chocolate" width="50%" %}
 *Left: this little guy had a big belly!*
 
 We had an adele penguin and a crab eater seal lying lazily on ice. On the water, the staff had a frigging hot chocolate boat station, where we got our hot chocolate. 
 
-{% include image.html src="Antarctica/seal_2.jpeg" alt="seal_2" width="40%" %}{% include image.html src="Antarctica/seal_3.jpeg" alt="seal_3" width="40%" %}
+{% include image.html src="antarctica/seal_2.jpeg" alt="seal_2" width="40%" %}{% include image.html src="antarctica/seal_3.jpeg" alt="seal_3" width="40%" %}
 
 Unfortunately our tour was cut short as ice closed in, and we were called back to the ship by our captain. 
 
-{% include image.html src="Antarctica/captain_2.jpeg" alt="captain_2" width="50%" %}
+{% include image.html src="antarctica/captain_2.jpeg" alt="captain_2" width="50%" %}
 
 We spent the next hours on the bridge deck, listening to the captain explain how satellite and a drone flight confirmed his intuition that the sea ice was trouble!
 
@@ -502,7 +502,7 @@ On the ice, a cute penguine flapped on its belly using its back legs to propel t
 
 In the afternoon, we had an impromptu lecture on seals! We learnt about how they are divided into earless and ear-ed seals, and somehow walrus as a different category consisting of one spiecy only. We learnt about the 4 types of true seals (with ears) in Antarctica, the wendell, the leopard, the crab eater (misnomer! eats primarily fish and squids), and the Ross (named after the Ross ice shelf).
 
-{% include image.html src="Antarctica/seal_talk.jpeg" alt="seal_talk" width="28%" %}{% include image.html src="Antarctica/setting_up.jpeg" alt="setting_up" width="50%" %}
+{% include image.html src="antarctica/seal_talk.jpeg" alt="seal_talk" width="28%" %}{% include image.html src="antarctica/setting_up.jpeg" alt="setting_up" width="50%" %}
 
 <details class="expander" markdown="1">
 <summary>Click to expand: Lecture on Seals</summary>
@@ -566,25 +566,25 @@ The Antarctic ice seals — Weddell, leopard, crabeater, Ross — are close rela
 
 At around 3:30pm, we landed in hook point. The whole of the Resolution is in the ice, surrounded by thick ice. Ms. Q and I watched 3 seals and 2 penguins hanging out from the deck.
 
-{% include image.html src="Antarctica/walk_1.jpeg" alt="walk_1" width="50%" %}{% include image.html src="Antarctica/walk_2.jpeg" alt="walk_2" width="28%" %}
+{% include image.html src="antarctica/walk_1.jpeg" alt="walk_1" width="50%" %}{% include image.html src="antarctica/walk_2.jpeg" alt="walk_2" width="28%" %}
 
 Next comes the ice walk. As the name suggests, we walked on the sea ice, stretching far out to the mountains. It was hard to tell the depth of snow, whether it'd be 20cm deep or 50cm deep. When we hit the ice, we are greeted with crystal blue footprints.
 
-{% include image.html src="Antarctica/horizon.jpeg" alt="horizon" width="100%" %}
+{% include image.html src="antarctica/horizon.jpeg" alt="horizon" width="100%" %}
 
-{% include image.html src="Antarctica/selfie_walk.jpeg" alt="selfie_walk" width="50%" %}{% include image.html src="Antarctica/peng_1.jpeg" alt="peng_1" width="50%" %}
+{% include image.html src="antarctica/selfie_walk.jpeg" alt="selfie_walk" width="50%" %}{% include image.html src="antarctica/peng_1.jpeg" alt="peng_1" width="50%" %}
 
 A total of 4-5 penguins hung out with us for almost an hour, stretching its wings. The antarctic birds are lying on their bellies, pecking at its silver metallic like furs. They are also seen waddling along awkwardly on ice.
 
-{% include image.html src="Antarctica/peng_2.jpeg" alt="peng_2" width="50%" %}{% include image.html src="Antarctica/peng_3.jpeg" alt="peng_3" width="50%" %}
+{% include image.html src="antarctica/peng_2.jpeg" alt="peng_2" width="50%" %}{% include image.html src="antarctica/peng_3.jpeg" alt="peng_3" width="50%" %}
 
-{% include image.html src="Antarctica/peng_4.jpeg" alt="peng_4" width="50%" %}{% include image.html src="Antarctica/peng_5.jpeg" alt="peng_5" width="28%" %}
+{% include image.html src="antarctica/peng_4.jpeg" alt="peng_4" width="50%" %}{% include image.html src="antarctica/peng_5.jpeg" alt="peng_5" width="28%" %}
 
 We could tell that some adele penguins are not mature because the bottom of their chin is white and not fully black. They even actively approached us!!! Everyone really wanted to invite the oily fur friends to the ship.
 
 We had a fantastic debrief to wrap up the day, about the significance of crossing the Antarctic circle, the stories of the British W base, the whale tracking community, and our visiting scientist's work on collecting bird poop (to analyze avian flu).
 
-{% include image.html src="Antarctica/day4_debrief.jpeg" alt="day4_debrief" width="28%" %}
+{% include image.html src="antarctica/day4_debrief.jpeg" alt="day4_debrief" width="28%" %}
 
 <details class="expander" markdown="1">
 <summary>Click to expand: Day 4 debrief</summary>
@@ -604,7 +604,7 @@ We had a fantastic debrief to wrap up the day, about the significance of crossin
 
 After dinner in the midst of a sauna session, Ms. Q and I heard an announcement that there are whales! Whales everywhere! 
 
-{% include image.html src="Antarctica/whale_sunset_1.jpeg" alt="whale_sunset_1" width="50%" %}{% include image.html src="Antarctica/whale_sunset_2.jpeg" alt="whale_sunset_2" width="50%" %}
+{% include image.html src="antarctica/whale_sunset_1.jpeg" alt="whale_sunset_1" width="50%" %}{% include image.html src="antarctica/whale_sunset_2.jpeg" alt="whale_sunset_2" width="50%" %}
 
 So many humpback whales in the sunset - as close to a sunset in this latitude as possible - with the golden sun basking down on the ice covered antarctica.
 
@@ -616,17 +616,17 @@ The sun "set" in the Antarctic is gorgeous!
 
 We landed in the Petermann Island, wiht a stunning view of the glaciers on either sides of the channel. 
 
-{% include image.html src="Antarctica/hut_2.jpeg" alt="hut_2" width="50%" %}{% include image.html src="Antarctica/nest_1.jpeg" alt="nest_1" width="50%" %}
+{% include image.html src="antarctica/hut_2.jpeg" alt="hut_2" width="50%" %}{% include image.html src="antarctica/nest_1.jpeg" alt="nest_1" width="50%" %}
 
 We went on the zodiac trip to the island, with the Argentina hut right where we landed, surrounded by hundreds of penguins, whom had completely overtaken the hut.
 
-{% include image.html src="Antarctica/colony_5.jpeg" alt="colony_5" width="50%" %}{% include image.html src="Antarctica/grave_1.jpeg" alt="grave_1" width="50%" %}
+{% include image.html src="antarctica/colony_5.jpeg" alt="colony_5" width="50%" %}{% include image.html src="antarctica/grave_1.jpeg" alt="grave_1" width="50%" %}
 
 In the distance there is a cross to mark the grave of 3 British victims in 1982, after being trapped on breaking sea ice.
 
 We first visited the right side with a big colony of Adele penguins. We saw some moms feeding the young babies. 
 
-{% include image.html src="Antarctica/passion.jpeg" alt="passion" width="50%" %}{% include image.html src="Antarctica/tripod.jpeg" alt="tripod" width="50%" %}
+{% include image.html src="antarctica/passion.jpeg" alt="passion" width="50%" %}{% include image.html src="antarctica/tripod.jpeg" alt="tripod" width="50%" %}
 *Left: Penguins' sex life ; Right: I set my tripods here in the penguine bathhouse for around 45 mins!*
 
 <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
@@ -641,12 +641,12 @@ We first visited the right side with a big colony of Adele penguins. We saw some
 
 On the left side of the island, it was a longer hike to the other side of the island, and we saw pools of algae green water, with tons of penguins swimming and cleaning their features.
 
-{% include image.html src="Antarctica/colony_3.jpeg" alt="colony_3" width="50%" %}{% include image.html src="Antarctica/chick_1.jpeg" alt="chick_1" width="50%" %}
+{% include image.html src="antarctica/colony_3.jpeg" alt="colony_3" width="50%" %}{% include image.html src="antarctica/chick_1.jpeg" alt="chick_1" width="50%" %}
 *Right: Can you spot the mom feeding the baby?*
 
 We even saw a skua (big brown bird) resting and protecting its eggs. The penguins have their own highways and walk awkwardly, on their belly and on their legs -- repeating the cycle of falling, getting back, and then falling again.
 
-{% include image.html src="Antarctica/colony_6.jpeg" alt="colony_6" width="50%" %}{% include image.html src="Antarctica/delivery.jpeg" alt="delivery" width="50%" %}
+{% include image.html src="antarctica/colony_6.jpeg" alt="colony_6" width="50%" %}{% include image.html src="antarctica/delivery.jpeg" alt="delivery" width="50%" %}
 *Right: The delivery is for Chilean scientists who are staying until January 2027, not far from the right side of the island.*
 
 As we left the island, we saw a package for a scientist addressed to a certain Dr. Juan Hofer from Chile and Valparaiso.
@@ -671,17 +671,17 @@ The half of passengers that chosen the "long hike" was led up the mountain, to s
 
 Charcot was the captain of pourquoi pas, who focused on doing good science and caring for this crew. He was trapped in the Booth channel and spent a winter in Port Charcot, we hiked up the mountain where his cairn now stand.
 
-{% include image.html src="Antarctica/chinstrap.jpeg" alt="chinstrap" width="28%" %}{% include image.html src="Antarctica/colony_4.jpeg" alt="colony_4" width="67%" %}
+{% include image.html src="antarctica/chinstrap.jpeg" alt="chinstrap" width="28%" %}{% include image.html src="antarctica/colony_4.jpeg" alt="colony_4" width="67%" %}
 *Left: A rare sighting! They supposedly like to live in higher elevation than the other two types*
 
 On port Charcot, we saw our first chinstrap penguin, the last of the 3 that remained elusive. It was a bit smaller than others with a finer peak. 
 
-{% include image.html src="Antarctica/charcot_2.jpeg" alt="charcot_2" width="50%" %}{% include image.html src="Antarctica/muskateers.jpeg" alt="muskateers" width="50%" %}
+{% include image.html src="antarctica/charcot_2.jpeg" alt="charcot_2" width="50%" %}{% include image.html src="antarctica/muskateers.jpeg" alt="muskateers" width="50%" %}
 *Left: around a 30 mins hike up, with a view of the other side of the island.*
 
 We saw many more colonies on the way.
 
-{% include image.html src="Antarctica/egg_1.jpeg" alt="egg_1" width="50%" %}{% include image.html src="Antarctica/awks.jpeg" alt="awks" width="28%" %}
+{% include image.html src="antarctica/egg_1.jpeg" alt="egg_1" width="50%" %}{% include image.html src="antarctica/awks.jpeg" alt="awks" width="28%" %}
 
 > Penguine highways are everywhere! And when penguines have tarffic jammed with two opposing directions, it is called the Penguine shuffle.
 
@@ -704,7 +704,7 @@ On the return to our ship, we saw colonies of penguins climbing out of the water
 
 </details>
 
-{% include image.html src="Antarctica/charcot.jpeg" alt="charcot" width="35%" %}
+{% include image.html src="antarctica/charcot.jpeg" alt="charcot" width="35%" %}
 
 We ended the day with an awesome recap of the day about the sex lives of penguins by Kiliii, Charcot's story by Steven and excitement for tomorrow's voyage to the Wendell sea!  
 
@@ -712,33 +712,33 @@ We ended the day with an awesome recap of the day about the sex lives of penguin
 
 We are docked near the Trinity island, and taking a zodiac ride around Spert Island. 
 
-{% include image.html src="Antarctica/spert_0.jpeg" alt="spert_0" width="70%" %}
+{% include image.html src="antarctica/spert_0.jpeg" alt="spert_0" width="70%" %}
 *Thank you Sherry for this amazing shot!*
 
 This is an archepelago of volcanic rocks from the Jurassic age, and a stark contrast to the other islands.
 
 We saw some adorable chinstrap penguins and tons of birds, skuas, turns and cormorants. 
 
-{% include image.html src="Antarctica/spert_1.jpeg" alt="spert_1" width="50%" %}{% include image.html src="Antarctica/tunnel_1.jpeg" alt="tunnel_1" width="28%" %}
+{% include image.html src="antarctica/spert_1.jpeg" alt="spert_1" width="50%" %}{% include image.html src="antarctica/tunnel_1.jpeg" alt="tunnel_1" width="28%" %}
 *Left: Wendell seal and three chinstraps*
 
 We didn't get a chance to pass through the volcanic arch because a big ice berg was blocking it.
 
-{% include image.html src="Antarctica/graveyard.jpeg" alt="graveyard" width="35%" %}{% include image.html src="Antarctica/ice_berg_line.jpeg" alt="ice_berg_line" width="31%" %}
+{% include image.html src="antarctica/graveyard.jpeg" alt="graveyard" width="35%" %}{% include image.html src="antarctica/ice_berg_line.jpeg" alt="ice_berg_line" width="31%" %}
 
 *Right: The brown iceberg line is supposedly from when the ice berg was lying in the water horizontally.*
 
-{% include image.html src="Antarctica/archipelago.jpeg" alt="archipelago" width="50%" %}{% include image.html src="Antarctica/cave_1.jpeg" alt="cave_1" width="50%" %}
+{% include image.html src="antarctica/archipelago.jpeg" alt="archipelago" width="50%" %}{% include image.html src="antarctica/cave_1.jpeg" alt="cave_1" width="50%" %}
 
 We visited the ice berg graveyard, where the archipelago traps big ice bergs into the shallow bay.
 
-{% include image.html src="Antarctica/snow.jpeg" alt="snow" width="50%" %}
+{% include image.html src="antarctica/snow.jpeg" alt="snow" width="50%" %}
 
 It's a beautiful snow day here on Antarctica.
 
 The afternoon consisted of talks about our scientist's onboard project in tracking the avian flu, the diversity of whales, and krill, which powers the Antarctic ecosystem.
 
-{% include image.html src="Antarctica/scientist_1.jpeg" alt="scientist_1" width="35%" %}{% include image.html src="Antarctica/whales_2.jpeg" alt="whales_2" width="35%" %}
+{% include image.html src="antarctica/scientist_1.jpeg" alt="scientist_1" width="35%" %}{% include image.html src="antarctica/whales_2.jpeg" alt="whales_2" width="35%" %}
 
 <details class="expander" markdown="1">
 <summary>Click to expand: Fieldwork science by Jane, our visiting scientist</summary>
@@ -787,7 +787,7 @@ Five characteristics: warm-blooded, hair, live birth, nurse young, breathe air. 
 Humpbacks recovered well from whaling; the threats now are human — climate change, overfishing, entanglement, ship strikes, noise, drilling, hunting, capture for aquaria. Alex's ask: citizen science (Happywhale uploads), adopt/name a whale, donate — the trip can mean more than touching the seventh continent.
 </details>
 
-{% include image.html src="Antarctica/krill_1.jpeg" alt="krill_1" width="35%" %}{% include image.html src="Antarctica/krill_2.jpeg" alt="krill_2" width="35%" %}
+{% include image.html src="antarctica/krill_1.jpeg" alt="krill_1" width="35%" %}{% include image.html src="antarctica/krill_2.jpeg" alt="krill_2" width="35%" %}
 
 *Right: a dead krill specimen that was washed aboard the deck*
 
@@ -867,7 +867,7 @@ James's briefing: Spert was the western Peninsula's farewell. The ship rounds th
 
 At 6pm, we had one of our most memorable debriefs about the microbes, ecosystem, geology of the day so far.
 
-{% include image.html src="Antarctica/debrief_6.jpeg" alt="debrief_6" width="28%" %}{% include image.html src="Antarctica/cook_nook.jpeg" alt="cook_nook" width="50%" %}
+{% include image.html src="antarctica/debrief_6.jpeg" alt="debrief_6" width="28%" %}{% include image.html src="antarctica/cook_nook.jpeg" alt="cook_nook" width="50%" %}
 
 In the evening, we attended the Chef's Nook dinner. It was an amazing modern cuisine, all about food waste, with many courses with a fantastic story about ship's wastes, and using ingredients in creative ways.
 
@@ -900,7 +900,7 @@ We spent the rest of the evening laughing with Sherry about funny penguin photos
 
 ### Day 7 - Emporor Penguine Chicks
 
-{% include image.html src="Antarctica/bridge_1.jpeg" alt="bridge_1" width="50%" %}{% include image.html src="Antarctica/sea_ice.jpeg" alt="sea_ice" width="50%" %}
+{% include image.html src="antarctica/bridge_1.jpeg" alt="bridge_1" width="50%" %}{% include image.html src="antarctica/sea_ice.jpeg" alt="sea_ice" width="50%" %}
 
 We woke up in the Wendell sea, and close by Snow Hill Island where there are emperor penguins! 
 
@@ -912,32 +912,32 @@ Because they crawl on their enormous bellies, they look a lot like ice turtles.
 
 Next comes our favorite zodiac onboard the Resolution: seeing the emperor penguin chicks.
 
-{% include image.html src="Antarctica/emporer_1.jpeg" alt="emporer_1" width="28%" %}{% include image.html src="Antarctica/emporer_7.jpeg" alt="emporer_7" width="50%" %}
+{% include image.html src="antarctica/emporer_1.jpeg" alt="emporer_1" width="28%" %}{% include image.html src="antarctica/emporer_7.jpeg" alt="emporer_7" width="50%" %}
 
 On the first ice sheets, we were greeted with adult emporer penguins. They are much larger than the trio that we had encountered prior. Their neck contains the signature yellow marking, and their bellies are especially large compared with the head.
 
-{% include image.html src="Antarctica/scientist_2.jpeg" alt="scientist_2" width="50%" %}{% include image.html src="Antarctica/emporer_2.jpeg" alt="emporer_2" width="38%" %}
+{% include image.html src="antarctica/scientist_2.jpeg" alt="scientist_2" width="50%" %}{% include image.html src="antarctica/emporer_2.jpeg" alt="emporer_2" width="38%" %}
 *Jane, in the green vest, is our scientist, who is probably scooping up the chick's poop.*
 
 On the second ice sheet we tracked, we were greeted by a singular chick! It is still malting, with a fluffy grey fur. In size, it's only around 60% of an adult penguine, in that awkward malting transition, not yet an adult, but a very big baby.
 
-{% include image.html src="Antarctica/emporer_9.jpeg" alt="emporer_9" width="50%" %}{% include image.html src="Antarctica/emporer_3.jpeg" alt="emporer_3" width="50%" %}
+{% include image.html src="antarctica/emporer_9.jpeg" alt="emporer_9" width="50%" %}{% include image.html src="antarctica/emporer_3.jpeg" alt="emporer_3" width="50%" %}
 
-{% include image.html src="Antarctica/emporer_4.jpeg" alt="emporer_4" width="37%" %}{% include image.html src="Antarctica/emporer_5.jpeg" alt="emporer_5" width="50%" %}
+{% include image.html src="antarctica/emporer_4.jpeg" alt="emporer_4" width="37%" %}{% include image.html src="antarctica/emporer_5.jpeg" alt="emporer_5" width="50%" %}
 
 Our last and final island was full of these adorable emporer penguin chicks! It was the penguin daycare, with a few adults with like 50 chicks, with the adults cycling taking turn feeding, and burping into the chicks.
 
 > Emperor penguins are the deepest divers of the penguins, up to 300 meters deep, focusing on the squids.
 
-{% include image.html src="Antarctica/emporer_6.jpeg" alt="emporer_6" width="37%" %}{% include image.html src="Antarctica/emporer_10.jpeg" alt="emporer_10" width="50%" %}
+{% include image.html src="antarctica/emporer_6.jpeg" alt="emporer_6" width="37%" %}{% include image.html src="antarctica/emporer_10.jpeg" alt="emporer_10" width="50%" %}
 
-{% include image.html src="Antarctica/bbq.jpeg" alt="bbq" width="50%" %}
+{% include image.html src="antarctica/bbq.jpeg" alt="bbq" width="50%" %}
 
 We enjoyed a BBQ lunch on the 8th floor deck. The weather was warm and sunny, and the clam sea with ice bergs were the cherries on top.  
 
 In the afternoon, Ms. Q and I kayaked around the clam James Ross Island waters. We docked in the calm bay, got into a tiny kayak to get closer to the ice bergs. 
 
-{% include image.html src="Antarctica/kayak_0.jpeg" alt="kayak_0" width="50%" %}{% include image.html src="Antarctica/kayak_1.jpeg" alt="kayak_1" width="28%" %}
+{% include image.html src="antarctica/kayak_0.jpeg" alt="kayak_0" width="50%" %}{% include image.html src="antarctica/kayak_1.jpeg" alt="kayak_1" width="28%" %}
 
 We stayed close, but not too close. We are litereally seeing the "tip of the iceberg", which do go quite deep under the water.
 
@@ -957,7 +957,7 @@ We stayed close, but not too close. We are litereally seeing the "tip of the ice
 
 We took gorgeous underwater videos of the swiss cheese like structures of the ice bergs, which were at one point above the water and also below water. Ms Q and I took turns poking at the small pieces of floating ice. As we came back to the ship, we are greeted with a big ice cap with a crabeater seal and Adele penguin on top.
 
-{% include image.html src="Antarctica/polar_plunge.jpeg" alt="polar_plunge" width="50%" %}
+{% include image.html src="antarctica/polar_plunge.jpeg" alt="polar_plunge" width="50%" %}
 
 That evening, we took the infamous polar plunge, from the basecamp door to the 0 degrees water outside. 
 
@@ -965,7 +965,7 @@ There are essentially two zodiac boats with a platform in the middle, you jump f
 
 Some jumpers were sooo excited! While the others felt like that they were dying. It's so funny that we have such a bi-polar contrast!
 
-{% include image.html src="Antarctica/weddell_evening.jpeg" alt="weddell_evening" width="50%" %}
+{% include image.html src="antarctica/weddell_evening.jpeg" alt="weddell_evening" width="50%" %}
 
 That evening, we enjoyed a beautiful sunset, chatting with the captain, Laura the hotel lead, and everyone. It was a beautiful beautiful dusk in the Weddell sea!
 
@@ -975,7 +975,7 @@ How I wish this day will never end!
 
 We woke up docked on Bald Head, connected to continental antarctica.
 
-{% include image.html src="Antarctica/bald_head_1.jpeg" alt="bald_head_1" width="50%" %}{% include image.html src="Antarctica/mummy_1.jpeg" alt="mummy_1" width="50%" %}
+{% include image.html src="antarctica/bald_head_1.jpeg" alt="bald_head_1" width="50%" %}{% include image.html src="antarctica/mummy_1.jpeg" alt="mummy_1" width="50%" %}
 
 We zodiaced to ACTUAL continental Antarctica. It's true to its name, with no vegetation and full of little hills of rocks.
 
@@ -983,7 +983,7 @@ We saw a mummified crabeater seal, supposedly decades ago a seal got onto the ic
 
 We walked further to the other side of the sea. It is an iceberg graveyard and we took photos of the gorgeous ice flow with the occasional breakage.
 
-{% include image.html src="Antarctica/bald_head_2.jpeg" alt="bald_head_2" width="50%" %}{% include image.html src="Antarctica/mummy_2.jpeg" alt="mummy_2" width="50%" %}
+{% include image.html src="antarctica/bald_head_2.jpeg" alt="bald_head_2" width="50%" %}{% include image.html src="antarctica/mummy_2.jpeg" alt="mummy_2" width="50%" %}
 
 We further explored the ice rocked ashore full of swiss cheese holes. 
 
@@ -991,7 +991,7 @@ Further ashore, we saw a mummified teenage crab eater seal and a bird, both perf
 
 We attended Natalie's talk about penguins, and the amazing adaptations that it has made! The talk focused on both Adeles and Emporer penguins.
 
-{% include image.html src="Antarctica/talk_7.jpeg" alt="talk_7" width="40%" %}
+{% include image.html src="antarctica/talk_7.jpeg" alt="talk_7" width="40%" %}
 
 <details class="expander" markdown="1">
 <summary>Click to expand: Lecture on Penguins</summary>
@@ -1089,11 +1089,11 @@ We attended Natalie's talk about penguins, and the amazing adaptations that it h
 - Quote of the day: *"We don't see things as they are. We see them as we are."*
 </details>
 
-{% include image.html src="Antarctica/orca_1.jpeg" alt="orca_1" width="50%" %}
+{% include image.html src="antarctica/orca_1.jpeg" alt="orca_1" width="50%" %}
 
 After lunch, enroute to Devil Island, we saw a pod of killer whales hunting in the sea, sometimes poking out its huge white and black face, and even fluking at times.
 
-{% include image.html src="Antarctica/devil_1.jpeg" alt="devil_1" width="28%" %}{% include image.html src="Antarctica/devil_7.jpeg" alt="devil_7" width="50%" %}
+{% include image.html src="antarctica/devil_1.jpeg" alt="devil_1" width="28%" %}{% include image.html src="antarctica/devil_7.jpeg" alt="devil_7" width="50%" %}
 *Left: Chick!*
 
 Devil island has thousands of penguins lying on a rather steep rock face. 
@@ -1102,11 +1102,11 @@ The beach is full of these little guys hopping into and out the ocean, or climbi
 
 There were so many big grey Adele chicks, some parents even have two fat chicks. 
 
-{% include image.html src="Antarctica/devil_6.jpeg" alt="devil_6" width="50%" %}{% include image.html src="Antarctica/devil_5.jpeg" alt="devil_5" width="50%" %}
+{% include image.html src="antarctica/devil_6.jpeg" alt="devil_6" width="50%" %}{% include image.html src="antarctica/devil_5.jpeg" alt="devil_5" width="50%" %}
 
 We did find decomposed bodies of the dead Adeles as well on the ground. 
 
-{% include image.html src="Antarctica/devil_4.jpeg" alt="devil_4" width="50%" %}{% include image.html src="Antarctica/devil_2.jpeg" alt="devil_2" width="50%" %}
+{% include image.html src="antarctica/devil_4.jpeg" alt="devil_4" width="50%" %}{% include image.html src="antarctica/devil_2.jpeg" alt="devil_2" width="50%" %}
 
 Eery once in a while, they raise their heads into the clouds and squeeek. 
 
@@ -1126,7 +1126,7 @@ Eery once in a while, they raise their heads into the clouds and squeeek.
   </div>
 </div>
 
-{% include image.html src="Antarctica/devil_3.jpeg" alt="devil_3" width="50%" %}{% include image.html src="Antarctica/fall_1.jpeg" alt="fall_1" width="50%" %}
+{% include image.html src="antarctica/devil_3.jpeg" alt="devil_3" width="50%" %}{% include image.html src="antarctica/fall_1.jpeg" alt="fall_1" width="50%" %}
 *Left: Can you believe there are so many friggin penguins? Right: Cape Well-Met on Vega Island*
 
 > Cape Well-met is where the reunion point of the Swedish expedition disaster took place. Nordenskjöld's ship Antarctic was crushed and sank in February 1903, splitting the expedition into three stranded groups who had no idea if the others were alive: Nordenskjöld at Snow Hill Island, Andersson's party wintering in a rock hut at Hope Bay, and the ship's crew on Paulet Island. On 12 October 1903, Nordenskjöld's sledging party met Andersson, Duse, and Grunden at that cape on Vega Island — each side had assumed the other might be dead. Hence "Well-met." Weeks later the Argentine rescue ship Uruguay picked everyone up. Nobody died, which is why it's remembered as the happy-ending version of an Antarctic shipwreck.
@@ -1147,7 +1147,7 @@ Eery once in a while, they raise their heads into the clouds and squeeek.
 
 As we are leaving Antarctica, the killer whale pod came by to bis us good bye in the sunset, along with a a meltwater waterfall off the cliffs by Cape Well-met on Vega Island. This waterfall is the result of seasonal melt water. You don't see a waterfall everyday here in the Antarctic.
 
-{% include image.html src="Antarctica/christmas_eve_party.jpeg" alt="christmas_eve_party" width="50%" %}
+{% include image.html src="antarctica/christmas_eve_party.jpeg" alt="christmas_eve_party" width="50%" %}
 
 The ship staff put on a beautiful show, sing alongside, carols for the Christmas eve; afterwards, Ms. Q and I had a wonderful time as Iceberg 270 degrees lounge is converted to the dark dance floor. 
 
@@ -1157,7 +1157,7 @@ We had brunch at 10am, and attended a few talks by the staff.
 
 There are birds following the ship, as it swung back and forth on the drake passage.
 
-{% include image.html src="Antarctica/day9_talk1.jpeg" alt="day9_talk1" width="28%" %}{% include image.html src="Antarctica/day9_talk2.jpeg" alt="day9_talk2" width="50%" %}
+{% include image.html src="antarctica/day9_talk1.jpeg" alt="day9_talk1" width="28%" %}{% include image.html src="antarctica/day9_talk2.jpeg" alt="day9_talk2" width="50%" %}
 
 <details class="expander" markdown="1">
 <summary>Click to expand: What people thought Antarctica was — Kelly</summary>
@@ -1351,7 +1351,7 @@ We had numerous talks on day 10, as we are wrapping up the drake passage.
 
 We had talks on the Antarctic treaty system, diving kits, and especially the captain's 120 mins passion talk the PC5 ice breaker shop 🥲.
 
-{% include image.html src="Antarctica/cj.jpeg" alt="cj" width="40%" %}{% include image.html src="Antarctica/ats.jpeg" alt="ats" width="40%" %}
+{% include image.html src="antarctica/cj.jpeg" alt="cj" width="40%" %}{% include image.html src="antarctica/ats.jpeg" alt="ats" width="40%" %}
 
 <details class="expander" markdown="1">
 <summary>Click to expand: Antarctica Treaty System</summary>
@@ -1468,14 +1468,14 @@ The captain's boss, late 70s, probably retiring 2026–27 — "a huge void." His
 </details>
 
 
-{% include image.html src="Antarctica/captain_talk.jpeg" alt="captain_talk" width="28%" %}{% include image.html src="Antarctica/oragami.jpeg" alt="oragami" width="50%" %}
+{% include image.html src="antarctica/captain_talk.jpeg" alt="captain_talk" width="28%" %}{% include image.html src="antarctica/oragami.jpeg" alt="oragami" width="50%" %}
 
-{% include image.html src="Antarctica/goodbyes.jpeg" alt="goodbyes" width="50%" %}{% include image.html src="Antarctica/goodbyes2.jpeg" alt="goodbyes2" width="50%" %}
+{% include image.html src="antarctica/goodbyes.jpeg" alt="goodbyes" width="50%" %}{% include image.html src="antarctica/goodbyes2.jpeg" alt="goodbyes2" width="50%" %}
 
 
 We did some nice paper origami of penguins, whale and krill, then had our final debriefing, with a good bye to our staff!   
 
-{% include image.html src="Antarctica/docking.jpeg" alt="docking" width="50%" %}
+{% include image.html src="antarctica/docking.jpeg" alt="docking" width="50%" %}
 
 What a wonderful trip to the white continent with Ms. Q!
 
