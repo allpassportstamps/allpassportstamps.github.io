@@ -11,6 +11,11 @@ tags: [Uncountry]
 
 The White Continent. Ms. Q and I were finally on our once-in-a-lifetime honeymoon cruise! I usually start these posts with a few interesting facts for my future self. This time, maybe I'll leave that space blank. It is the White Continent, after all.
 
+Our honeymoon had already taken us to [Buenos Aires and Ushuaia]({% post_url 2026-12-15-Argentina-Roadtrip-End-Of-The-World %}). From Ushuaia, the National Geographic Resolution took us across the Drake Passage and south of the Antarctic Circle. Then we doubled back, rounded the tip of the Antarctic Peninsula, and headed into the Weddell Sea in search of emperor penguins.
+
+<iframe title="Our Antarctic voyage aboard the National Geographic Resolution, December 17–27, 2026" src="https://www.google.com/maps/d/embed?mid=1NNQOsUuNcg9VEs2aGn7EhGZsI7N92bQ" loading="lazy" allowfullscreen style="display:block;width:100%;height:clamp(320px,55vh,520px);border:0;"></iframe>
+
+[Open the ship's voyage map in Google Maps](https://www.google.com/maps/d/viewer?mid=1NNQOsUuNcg9VEs2aGn7EhGZsI7N92bQ)
 
 ### Day 1 — See you later, Ushuaia!
 
@@ -415,7 +420,7 @@ Kiliii is a National Geographic photographer and storyteller, on assignment on t
    Same subject, three ways of seeing, a much bigger story.
 </details>
 
-Kiliii, the whale singer, was halfway through his talk when we spotted LAND! Suddenly, everyone was looking out the window. A new continent. My seventh!
+Kiliii, the whale singer, was halfway through his talk when we spotted LAND! Suddenly, everyone was looking out the window. My first glimpse of Antarctica, my seventh continent!
 
 {% include image.html src="antarctica/birthday.jpeg" alt="birthday" width="50%" %}
 
@@ -500,7 +505,7 @@ We spent the next few hours on the bridge deck listening to the captain explain 
 One little penguin slid along on its belly, pushing through the snow with its feet. Every so often, up it popped onto two feet again.
 
 
-That afternoon, we had an impromptu lecture on seals! We learned about earless and eared seals and how the walrus somehow gets a whole category to itself, with just one species. We also learned about Antarctica's four true seals (with ears) — the Weddell, the leopard, the crabeater (a misnomer! It eats mainly fish and squid), and the Ross (named after the Ross Ice Shelf).
+That afternoon, we had an impromptu lecture on seals! We learned about earless and eared seals and how the walrus somehow gets a whole category to itself, with just one species. Antarctica's four true seals — the Weddell, leopard, crabeater, and Ross — all lack external ear flaps. And the crabeater? It mostly eats krill. Who came up with that name?
 
 {% include image.html src="antarctica/seal_talk.jpeg" alt="seal_talk" width="28%" %}{% include image.html src="antarctica/setting_up.jpeg" alt="setting_up" width="50%" %}
 
@@ -706,7 +711,7 @@ On our way back to the ship, we watched penguins pour out of the water in a reve
 
 {% include image.html src="antarctica/charcot.jpeg" alt="charcot" width="35%" %}
 
-Kiliii wrapped up the day with the sex lives of penguins, Steven told us Charcot's story, and we got excited about tomorrow's voyage toward the Weddell Sea!
+Kiliii wrapped up the day with the sex lives of penguins, Stephen told us Charcot's story, and we got excited about tomorrow's voyage toward the Weddell Sea!
 
 ### Day 6 — Spert Island and krill
 
@@ -971,13 +976,13 @@ We watched the sun go down while chatting with the captain, Laura (our hotel lea
 
 How I wished this day would never end!
 
-### Day 8 — Mummies and twenty thousand Adélies
+### Day 8 — Mummies and a hillside of Adélie nests
 
 The next morning, we woke up off Bald Head, connected to the Antarctic mainland.
 
 {% include image.html src="antarctica/bald_head_1.jpeg" alt="bald_head_1" width="50%" %}{% include image.html src="antarctica/mummy_1.jpeg" alt="mummy_1" width="50%" %}
 
-We took a Zodiac to ACTUAL continental Antarctica! True to its name, Bald Head was all little rocky hills without a trace of vegetation.
+Five days after spotting land from the ship, we stepped out of the Zodiac and set foot on the Antarctic mainland for the first time. Now I was actually standing on my seventh continent! True to its name, Bald Head was all little rocky hills without a trace of vegetation.
 
 We found a mummified crabeater seal. Apparently, decades ago, it got onto the ice and couldn't find a hole to dive back into the sea. The cold, dry wind mummified it before scavengers could get to it. Teeth, fur, everything still intact.
 
@@ -1096,7 +1101,7 @@ After lunch, en route to Devil Island, we spotted a pod of killer whales hunting
 {% include image.html src="antarctica/devil_1.jpeg" alt="devil_1" width="28%" %}{% include image.html src="antarctica/devil_7.jpeg" alt="devil_7" width="50%" %}
 *Left: Chick!*
 
-Thousands of penguins covered the steep rock face on Devil Island.
+Thousands of penguins covered the steep rock face on Devil Island. The colony had an estimated 20,000 Adélie nests!
 
 Down on the beach, these little guys were hopping in and out of the ocean and scrambling up and down the hill. Keeping five meters away was impossible, haha!
 
@@ -1477,7 +1482,9 @@ We folded origami penguins, a whale, and krill, then gathered for our final debr
 
 {% include image.html src="antarctica/docking.jpeg" alt="docking" width="50%" %}
 
-Next stop, Ushuaia. What a wonderful trip to the White Continent with Ms. Q!
+What a wonderful trip to the White Continent with Ms. Q!
+
+Back in Ushuaia, we traded the Resolution for a rental car and [followed the Beagle Channel east to Puerto Almanza]({% post_url 2026-12-15-Argentina-Roadtrip-End-Of-The-World %}#days-4--5--a-road-trip-east-from-ushuaia-along-the-beagle-channel).
 
 ### Timeline view for my future self
 

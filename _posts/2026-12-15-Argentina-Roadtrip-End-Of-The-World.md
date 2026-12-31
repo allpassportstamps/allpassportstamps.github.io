@@ -101,7 +101,7 @@ As we sailed along the Beagle Channel, we had Chile to the south and Argentina t
 
 {% include image.html src="argentina/beagle.jpeg" alt="beagle" width="50%" %}{% include image.html src="argentina/lighthouse.jpeg" alt="lighthouse" width="50%" %}
 
-And of course, we sailed out to the famous lighthouse at the end of the world before heading back to board our cruise ship.
+And of course, we sailed out to the famous lighthouse at the end of the world before heading back to board the National Geographic Resolution. Next stop on our honeymoon — [Antarctica and the emperor penguin chicks]({% post_url 2026-12-17-Antarctica-Antarctica-Emperor-Penguin-Chicks %})!
 
 ### Days 4 & 5 — A road trip east from Ushuaia along the Beagle Channel
 
