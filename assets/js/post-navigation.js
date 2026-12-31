@@ -4,7 +4,7 @@
   const body = document.querySelector('.article-page .post-body');
   if (!body) return;
   const headings = Array.from(body.querySelectorAll('h2, h3'))
-    .filter(heading => heading.textContent.trim());
+    .filter(heading => heading.textContent.trim() && !heading.closest('details'));
   if (headings.length < 3) return;
 
   const menu = document.createElement('details');
