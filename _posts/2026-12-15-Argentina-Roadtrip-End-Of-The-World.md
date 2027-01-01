@@ -28,7 +28,7 @@ We landed at 9 a.m. It took Ms. Q and me a long time to get through customs and 
 
 First up, two wonderful empanadas. There were so many fillings to choose from! The crispy pastry went perfectly with the savory fillings. My favorite part of the juicy ham and cheese empanada was seeing how far I could stretch the cheese!
 
-Our guide, Luis, walked us through the history of the Plaza de Mayo since Argentina gained independence in May 1816.
+At the Plaza de Mayo, our guide, Luis, told us about the May Revolution of 1810. Six years later, on July 9, 1816, Argentina declared its independence.
 
 {% include image.html src="argentina/pink_house.jpeg" alt="pink_house" width="50%" %}{% include image.html src="argentina/protest.jpeg" alt="protest" width="28%" %}
 *There were so many metal barriers in front of the Pink House. Apparently, there's a protest here every couple of weeks.*

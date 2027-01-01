@@ -21,7 +21,7 @@ Our honeymoon had already taken us to [Buenos Aires and Ushuaia]({% post_url 202
 
 {% include image.html src="antarctica/ship_1.jpeg" alt="ship_1" width="50%" %}{% include image.html src="antarctica/ship_2.jpeg" alt="ship_2" width="50%" %}
 
-Back in Ushuaia after our catamaran ride, Ms. Q and I boarded the National Geographic Resolution around 5 p.m. There were 140 passengers aboard.
+Back in Ushuaia after our catamaran ride, Ms. Q and I boarded the National Geographic Resolution around 5 p.m. The ship can accommodate up to 126 guests.
 
 {% include image.html src="antarctica/group_1.jpeg" alt="group_1" width="50%" %}
 
